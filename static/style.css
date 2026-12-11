@@ -1,0 +1,90 @@
+:root{color-scheme:dark;--bg:#0b0b0f;--card:#14141b;--muted:#9898a5;--red:#ff3157}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--bg);color:#fff;font-family:Inter,system-ui,Arial,sans-serif;overflow-x:hidden}
+.glow{position:fixed;z-index:-1;width:420px;height:420px;right:-170px;top:80px;background:#ff174433;filter:blur(100px);border-radius:50%}
+header{height:76px;max-width:1080px;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.brand{font-weight:900;letter-spacing:1px;font-size:19px}.brand b{color:var(--red)}.ig{font-size:25px;color:#ff5578;vertical-align:-2px;margin-right:8px}
+.free{font-size:10px;letter-spacing:1.5px;border:1px solid #ff315766;color:#ff6682;padding:8px 11px;border-radius:20px}
+main{width:min(680px,calc(100% - 36px));margin:86px auto 50px;text-align:center}
+.eyebrow{font-size:10px;letter-spacing:2.5px;color:#c4c4ce}.eyebrow span{display:inline-block;width:6px;height:6px;background:#ff3157;border-radius:50%;margin:0 8px 1px 0;box-shadow:0 0 12px #ff3157}
+h1{font-size:clamp(48px,10vw,82px);line-height:.96;letter-spacing:-4px;margin:22px 0 16px;font-weight:950}h1 em{font-style:normal;color:var(--red)}
+.sub{color:#aaaab5;font-size:15px;margin:0 auto 34px}
+.panel{padding:25px;background:linear-gradient(145deg,#191920,#111116);border:1px solid #ffffff16;border-radius:19px;text-align:left;box-shadow:0 20px 70px #0008}
+label{display:block;color:#b9b9c4;font-size:10px;letter-spacing:1.6px;font-weight:800;margin:0 0 10px}
+.input-wrap{height:56px;display:flex;align-items:center;gap:12px;padding:0 15px;background:#0b0b10;border:1px solid #ffffff1b;border-radius:11px;color:#ff5474}
+input{width:100%;border:0;outline:0;background:transparent;color:#fff;font-size:14px;min-width:0}input::placeholder{color:#666672}
+button{width:100%;height:56px;margin-top:13px;border:0;border-radius:11px;background:linear-gradient(100deg,#ff3157,#e71949);color:white;font-weight:900;letter-spacing:1px;font-size:13px;cursor:pointer;box-shadow:0 8px 25px #ff315733}
+button:disabled{opacity:.6;cursor:wait}.btn-icon{font-size:20px;vertical-align:-2px;margin-right:8px}
+#status{font-size:13px;color:#bdbdc7;line-height:1.5;margin-top:13px;min-height:18px}#status a{color:#ff718b;font-weight:800}
+.features{display:flex;justify-content:center;gap:34px;margin:34px 0 26px}.features div{display:flex;flex-direction:column;gap:7px}.features b{color:#ff5474;font-size:11px}.features span{font-size:11px;color:#b4b4bf}
+.notice{max-width:510px;margin:auto;color:#777783;font-size:10px;line-height:1.6}
+footer{max-width:1080px;margin:0 auto;padding:20px 24px;border-top:1px solid #ffffff12;color:#777783;font-size:10px;letter-spacing:1px}footer span{float:right}
+@media(max-width:520px){main{margin-top:68px}.panel{padding:18px}h1{letter-spacing:-2.5px}.features{gap:17px}.features span{font-size:10px}.sub{font-size:13px}}
+
+/* INSTA DOWN 06 — PREMIUM UPDATE */
+body {
+  background:
+    radial-gradient(ellipse at 50% 0%, #36101c 0%, transparent 48%),
+    #08080c;
+}
+
+.brand {
+  font-size: 21px;
+  text-shadow: 0 0 18px #ff315755;
+}
+
+.brand::after {
+  content: "06";
+  display: inline-block;
+  margin-left: 7px;
+  padding: 4px 7px;
+  color: white;
+  background: linear-gradient(135deg,#ff3157,#a9002d);
+  border-radius: 6px;
+  font-size: 11px;
+  vertical-align: 3px;
+}
+
+main {
+  animation: appear .8s ease both;
+}
+
+.panel {
+  border-color: #ff315744;
+  box-shadow: 0 20px 70px #000a, 0 0 35px #ff315710;
+  transition: .3s;
+}
+
+.panel:focus-within {
+  border-color: #ff3157;
+  box-shadow: 0 0 35px #ff315722;
+}
+
+button {
+  transition: transform .18s, filter .18s, box-shadow .18s;
+}
+
+button:active {
+  transform: scale(.97);
+  filter: brightness(1.2);
+}
+
+button:not(:disabled):hover {
+  box-shadow: 0 0 30px #ff315766;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.ig {
+  text-shadow: 0 0 15px #ff3157;
+}
+
+.free {
+  box-shadow: 0 0 18px #ff315711;
+}
+
+footer {
+  color: #9999a8;
+}
